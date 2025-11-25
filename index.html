@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Perfumes – Steven Web</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+  <div class="nav-wrapper">
+
+    <h1>Perfumería Premium</h1>
+
+    <!-- MENÚ HORIZONTAL DESKTOP -->
+    <nav class="desktop-menu">
+      <a href="#categorias">Categorías de Perfumes</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- MENÚ HAMBURGUESA (solo móvil/tablet) -->
+    <div id="hamburger" class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+
+  </div>
+
+  <p>Catálogo exclusivo de más de 100 perfumes</p>
+</header>
+
+<!-- MENÚ CORTINA PARA MOVIL/TABLET -->
+<nav id="curtainMenu" class="curtain-menu">
+    <!-- BOTÓN DE RETROCEDER -->
+  <button id="btnBack" class="btn-back">⟵ Volver</button>
+  <ul>
+    <li><a href="#categorias">Categorías de Perfumes</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+
+  
+
+  
+  <main id="app"></main>
+
+<section id="contacto" style="padding:40px; background:#fff;">
+  <h2>Contacto</h2>
+  <p>WhatsApp: +593 999 999 999</p>
+  <p>Email: estivencontacto@perfumeria.com</p>
+  <p>Fragrancia 100% que perdura</p>
+  <div class="contactoFor">
+    <form id="leadForm">
+                <input type="hidden" id="perfumeId" name="perfumeId" value="">
+                <input type="hidden" id="perfumeName" name="perfumeName" value="">
+
+                <div class="form-group">
+                    <label for="leadName">Nombre Completo:</label>
+                    <input type="text" id="leadName" name="leadName" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="leadEmail">Correo Electrónico:</label>
+                    <input type="email" id="leadEmail" name="leadEmail" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="leadPhone">Teléfono (Opcional):</label>
+                    <input type="tel" id="leadPhone" name="leadPhone">
+                </div>
+                
+                <button type="submit" class="submit-btn">Participar Ahora</button>
+                <p id="formMessage" class="message"></p>
+            </form>
+  </div>
+  
+</section>
+
+<footer>
+    <p>dieñada por Bbanguera</p>
+</footer>
+  
+
+  <script src="index.js"></script>
+</body>
+</html>
