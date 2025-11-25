@@ -195,6 +195,10 @@ body {
 .left { left: 0; }
 .right { right: 0; }
 
+.footer {
+    color: #020e24;
+}
+
 @media (max-width: 600px) {
   .product {
     min-width: 140px;
